@@ -19,5 +19,11 @@ export default defineConfig([
       ecmaVersion: 2020,
       globals: globals.browser,
     },
+    rules: {
+      ...reactRefresh.configs.vite.rules,
+      'semi': ['error', 'always'],
+      'quotes': ['error', 'single'],
+      'jsx-quotes': ['error', 'prefer-single']
+    },
   },
 ])
